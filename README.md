@@ -15,12 +15,16 @@
 
 ### 🌍 [Africa Export Radar](https://github.com/JJaures10/africa-export-radar)
 Which Russian products fit which African markets? Clusters 54 African countries by the structure of their imports (UN Comtrade, CLR transform + k-means, validated with bootstrap stability), then scores Russia's export opportunities with revealed comparative advantage and a market-fit index.
+
 **Live dashboard (RU/EN): [africa-export-radar-jj.streamlit.app](https://africa-export-radar-jj.streamlit.app/)**
+
 `Python` `scikit-learn` `pandas` `Plotly` `Streamlit` `GitHub Actions`
 
 ### 📉 [Churn Radar](https://github.com/JJaures10/telecom-customer-churn-prediction)
 A telecom churn model turned into a production service: cost-based model selection, SHAP explanations, retention recommendations, an API, tests, CI/CD, Docker and drift monitoring. Catches 78% of churners vs 52% for the first notebook version.
+
 **Live demo: [churn-radar-jj.streamlit.app](https://churn-radar-jj.streamlit.app/)**
+
 `LightGBM` `SHAP` `FastAPI` `Docker` `MLflow` `Streamlit`
 
 ### 💳 [Credit Card Fraud Detection](https://github.com/JJaures10/credit_card_fraud_detection)
@@ -31,6 +35,9 @@ Fraud detection on highly imbalanced transactions with Random Forest and Isolati
 ## Tech stack
 
 **ML & data:** Python, SQL, pandas, NumPy, scikit-learn, LightGBM, SHAP
+
 **MLOps & deployment:** FastAPI, Docker, MLflow, GitHub Actions, Streamlit
+
 **Visualisation:** Plotly, Matplotlib
+
 **Web (background):** HTML, CSS, JavaScript, Django
