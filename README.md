@@ -7,7 +7,7 @@
 - 🌍 Interested in trade, finance and data for Africa
 - 🗣️ French · English · Russian
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jean--Jaurès%20Kedji-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jean-jaur%C3%A8s-kedji-207466241)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jean--Jaurès%20Kedji-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jean-jaures-kedji)
 
 ---
 
